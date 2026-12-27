@@ -1,6 +1,6 @@
-﻿# Rust Vibrance
+# Rust Vibrance
 
-A small Windows utility that gives **Rust** a per-game color look â€” stronger colors and a night-time shadow boost â€” **without touching the game**. Vibrance goes through the NVIDIA driver and brightness through Windows' display gamma, so nothing is injected into Rust, hooked or modified.
+A small Windows utility that gives **Rust** a per-game color look — stronger colors and a night-time shadow boost — **without touching the game**. Vibrance goes through the NVIDIA driver and brightness through Windows' display gamma, so nothing is injected into Rust, hooked or modified.
 
 ![Display page](docs/display.png)
 
@@ -42,9 +42,9 @@ Settings are stored in `%APPDATA%\RustVibrance\settings.json`.
 |---|---|
 | Night mode on/off | **F9** in game, the Night mode switch, or the tray menu |
 | Vibrance on/off | **F10**, the Digital Vibrance switch, or the tray menu |
-| Change a hotkey | Hotkeys â†’ **Record keybind**, then press a key or a Ctrl/Alt/Shift combination (Esc cancels) |
-| Save a look | Profiles â†’ **Save current as newâ€¦** |
-| Exit and restore everything | Tray icon â†’ **Exit**, or Settings â†’ **Exit Rust Vibrance** |
+| Change a hotkey | Hotkeys → **Record keybind**, then press a key or a Ctrl/Alt/Shift combination (Esc cancels) |
+| Save a look | Profiles → **Save current as new…** |
+| Exit and restore everything | Tray icon → **Exit**, or Settings → **Exit Rust Vibrance** |
 
 Vibrance uses the NVIDIA Control Panel scale: **50% = normal, 100% = maximum**. Night mode's shadow boost is a percentage of the tuned curve: 100% is the tuned value, and up to 130% brightens more but adds grey and banding. Windows refuses gamma ramps that are too extreme, so 130% is the cap. If a strong mix of night, gamma, brightness and contrast is still refused, the app applies the strongest version Windows accepts and says so on the dashboard.
 
